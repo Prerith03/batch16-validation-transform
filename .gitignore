@@ -5,3 +5,6 @@ output/*.csv
 __pycache__/
 *.pyc
 *.db
+
+data/archive/*
+data/rejected/*
