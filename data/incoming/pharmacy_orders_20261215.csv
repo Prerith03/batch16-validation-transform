@@ -1,0 +1,8 @@
+order_id,drug_code,hcp_name,territory,vials_qty,unit_price_usd,rebate_pct,order_date,order_status
+ORD-1001,DRG-ONC-01,  Dr. Ananya Sharma ,South,10,950.00,10.0,2026-12-10,Delivered
+ORD-1002,DRG-IMM-02,dr. rohan verma,north,5,680.00,0.0,11/12/2026,delivered
+ORD-1001,DRG-ONC-01,Dr. Ananya Sharma,SOUTH,12,950.00,10.0,2026-12-10,DELIVERED
+ORD-1003,DRG-NEU-04,Dr. Meera Iyer,West,8,420.00,35.0,2026-12-12,PENDING
+ORD-1004,DRG-CRD-03,Dr. Vikram Rao,East,-4,150.00,5.0,2026-12-13,DELIVERED
+ORD-1005,DRG-IMM-02,Dr. Priya Nair,North,6,680.00,,2026-12-14,CANCELLED
+ORD-1006,DRG-ONC-05,  dr. kiran patel ,west,4,1200.00,,15/12/2026,delivered
